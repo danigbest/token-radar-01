@@ -1,5 +1,11 @@
 # Token Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/danigbest/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/danigbest/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+Built for the [make.fun token-radar-01 bounty](https://make.fun/bounty/token-radar-01) — $1,325 in USDC.
+
 A token launch radar for make.fun's `token-radar-01` bounty: every protocol in
 the sealed snapshot that records no token, ranked by what its token would be
 worth if the protocol's record stayed as it is, with a costed farm plan for
