@@ -39,8 +39,13 @@ Account: @deni-saputra-2, wallet 94HBZZawr3DshFHbA3nJ1x8GQbU2ofU145K9dzk7zHiW.
   rebuild, 529,560 bytes, under the 1.5 MiB cap; dossier text 36,084 bytes,
   under the 65,536 cap so the judge reads the whole dashboard source).
 - Repo: danigbest/token-radar-01 (public, created 2026-12-01T07:16:48Z, after
-  the competition opened). Text files pushed via github push-files (see commit
-  below). Screenshots (PNG) uploaded via browser — see parent's note.
+  the competition opened). Text files pushed via github push-files, commit
+  9a04a9f5920e6635a4ef53fc06395297c7496e7f (branch main, 1 Dec 2026 ~07:33 WIB,
+  approval card approved). Tree verified: main.ts, lib/model.ts,
+  vendor/makefun-board.ts, dashboard/{index.html, app.css, app.js}, README.md,
+  LICENSE, .makefun/owner.json, SUBMIT-LOG.md. Screenshots (PNG) still need
+  upload via browser — push-files is text-only. Repo About (homepage +
+  topics) also still to set via browser.
 
 ## Submissions
 
